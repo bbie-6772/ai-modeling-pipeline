@@ -2,7 +2,7 @@
 command = "uvx"
 args = [
   "--from",
-  "git+https://github.com/bbie-6772/mcp-for-blender.git@69efd711b98d028424098e6deeb77f0327e2dcd6",
+  "git+https://github.com/bbie-6772/mcp-for-blender.git@feea38cb4fee394eba955ecec6c7d0bb559012a0",
   "mcp-for-blender",
 ]
 enabled_tools = [

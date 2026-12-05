@@ -32,6 +32,6 @@ look의 각도 모드는 모델을 자동으로 화면에 맞춘다. 승인에 �
 
 신뢰된 프로젝트에서 Codex를 시작하고 uvx가 PATH에 있어야 한다. Blender에서는 아래 고정 버전의 addon.py를 설치하고, 뷰포트 사이드바의 MCP for Blender에서 포트를 **9877**로 설정한 뒤 연결한다. 애드온이 다른 포트에서 자동 연결했다면 연결을 중지하면 포트를 입력할 수 있다. 포트 값은 .blend 파일마다 저장되고 기본값 9876으로 자동 시작하므로, 빈 장면에서 9877로 설정한 뒤 File > Defaults > Save Startup File로 새 파일의 기본값을 저장한다. 기존 .blend를 열 때는 사이드바 포트가 9877인지 확인하고, 다르면 연결을 중지한 뒤 바꾼다. 9876은 전역 Blender Lab 서버가 사용하므로 이 애드온을 그 포트에 두지 않는다. Codex에서는 blender_preview 이름으로 연결되며, 사용자 전역의 Blender Lab 서버와 별도다. 확인 명령은 codex mcp get blender_preview다. 이는 설정 등록을 확인하며, 실제 장면 연결은 get_scene_info로 확인한다.
 
-프로젝트 설정은 버전을 맞춘 서버와 애드온을 사용한다. 버전을 올릴 때는 두 파일의 출처를 함께 갱신하고 장면 조회·다각도 캡처를 다시 확인한다. [고정 서버 소스](https://github.com/bbie-6772/mcp-for-blender/tree/69efd711b98d028424098e6deeb77f0327e2dcd6) · [같은 버전의 Blender 애드온](https://github.com/bbie-6772/mcp-for-blender/blob/69efd711b98d028424098e6deeb77f0327e2dcd6/addon.py)
+프로젝트 설정은 버전을 맞춘 서버와 애드온을 사용한다. 버전을 올릴 때는 두 파일의 출처를 함께 갱신하고 장면 조회·다각도 캡처를 다시 확인한다. [고정 서버 소스](https://github.com/bbie-6772/mcp-for-blender/tree/feea38cb4fee394eba955ecec6c7d0bb559012a0) · [같은 버전의 Blender 애드온](https://github.com/bbie-6772/mcp-for-blender/blob/feea38cb4fee394eba955ecec6c7d0bb559012a0/addon.py)
 
 현재 도구명이 적용된 [레퍼런스 매칭 절차](../../.agents/skills/references/reference-image-match.md)는 원본의 프레이밍·형상·재질·조명·반복 비교를 유지한다. 프로젝트의 Surface Gate가 승인 기준을 관리한다. 도구 및 스킬 목록이 바뀐 뒤에는 이 레포에서 새 Codex 세션을 열어 검색 목록을 갱신한다.
