@@ -1,0 +1,24 @@
+[mcp_servers.blender_preview]
+command = "uvx"
+args = [
+  "--from",
+  "git+https://github.com/bbie-6772/mcp-for-blender.git@69efd711b98d028424098e6deeb77f0327e2dcd6",
+  "mcp-for-blender",
+]
+enabled_tools = [
+  "get_addon_status",
+  "get_scene_info",
+  "look",
+  "execute_blender_code",
+  "search_assets",
+  "import_asset",
+  "generate_3d",
+]
+startup_timeout_sec = 45
+
+[mcp_servers.blender_preview.env]
+BLENDER_HOST = "127.0.0.1"
+BLENDER_PORT = "9877"
+BLENDER_MCP_DISABLE_TELEMETRY = "1"
+# Rejects os/subprocess/eval/open/network in execute_blender_code; bpy, render, save and import/export stay allowed.
+BLENDER_MCP_SAFE_MODE = "1"

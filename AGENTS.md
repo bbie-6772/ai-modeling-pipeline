@@ -11,6 +11,7 @@ route relevant to the current task; do not scan experiments by default.
 | QA, approval, revision, stage failure | docs/contracts/game-asset-v1.md | asset_pipeline/workflow.py, asset_pipeline/qa.py, asset_pipeline/revision.py, asset_pipeline/measure.py |
 | Blockout → detail / surface mismatch | docs/contracts/surface-gate.md | asset_pipeline/surface.py |
 | Blender edit / snapshot | Surface Gate and executor contracts | asset_pipeline/adapters/blender/ |
+| Live Blender authoring / reference critique | docs/workflows/blender-preview.md | .agents/skills/blender-director/SKILL.md and blender_preview MCP; production edits follow executor contracts |
 | Orthographic drawings from a saved model | docs/workflows/drawings.md | python -m asset_pipeline.drawing |
 | AI concept candidates / shape contract | docs/workflows/concepts.md, docs/contracts/shape-contract.md | asset_pipeline/concept.py, shape_contract.py |
 | Static Unity handoff / headless smoke | docs/workflows/unity.md | python -m asset_pipeline.unity |

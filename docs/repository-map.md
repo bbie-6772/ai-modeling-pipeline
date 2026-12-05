@@ -4,6 +4,8 @@
 |---|---|---|
 | asset_pipeline/ | 런타임·공통 파일 경계·Surface Gate·legacy 검사기 | 구현/검증 변경 |
 | asset_pipeline/adapters/blender/ | 승인 plan 실행·Blender worker·snapshot exporter | Blender 연결 |
+| .codex/config.toml | 고정된 upstream의 Blender 제작·미리보기 도구 연결 | 라이브 제작·검토 |
+| .agents/skills/ | 선별 이식한 Blender 제작 스킬과 기술 자료 | Codex 전문 스킬 선택 |
 | profiles/ | 7개 종류의 필수/예외 QA 정책 | profile 선택/수정 |
 | templates/ | 재사용 run JSON과 사람이 작성할 RUN 기록 | 새 작업 시작 |
 | templates/legacy/ | 지금도 지원하는 detail-entry/final 설정 | 기존 설정 유지 |

@@ -23,6 +23,7 @@ python -m asset_pipeline runs/RUN_ID/run.json
 | 코어·profile·QA·수정·승인 | [game-asset-v1](docs/contracts/game-asset-v1.md) |
 | 단계별 체크리스트(조언용, 읽기 전용) | `python -m asset_pipeline.planner RUN.json` — [모델링 절차 1.1](docs/workflows/modeling.md) |
 | Blender snapshot·Surface Gate | [surface-gate](docs/contracts/surface-gate.md) |
+| Blender 제작 스킬·라이브 MCP | [Blender 라이브 제작·검토](docs/workflows/blender-preview.md), [blender-director](.agents/skills/blender-director/SKILL.md) |
 | 동일 모델의 정투영 3뷰·치수·파츠 표시 | [도면 생성](docs/workflows/drawings.md), `python -m asset_pipeline.drawing --help` |
 | 관측/추정 형상 계약·도면 대조 | [형상 계약](docs/contracts/shape-contract.md), `python -m asset_pipeline.shape_contract --help` |
 | AI 시안 요청·미승인 후보·계약 초안 | [시안 후보](docs/workflows/concepts.md), `python -m asset_pipeline.concept --help` |
